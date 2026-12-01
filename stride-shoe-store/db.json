@@ -1,0 +1,118 @@
+{
+  "shoes": [
+    {
+      "id": "1",
+      "name": "Air Pulse Runner",
+      "brand": "Nike",
+      "category": "Running",
+      "price": 8999,
+      "sizes": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "stock": 14,
+      "image": "/shoe2.jpg.png",
+      "description": "Lightweight breathable mesh running shoe with responsive foam cushioning."
+    },
+    {
+      "id": "2",
+      "name": "Urban Court Low",
+      "brand": "Adidas",
+      "category": "Sneakers",
+      "price": 6499,
+      "sizes": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "stock": 7,
+      "image": "/shoe3.jpg.png",
+      "description": "Classic low-top leather sneaker engineered for everyday street comfort."
+    },
+    {
+      "id": "3",
+      "name": "Apex Trail Pro",
+      "brand": "Puma",
+      "category": "Outdoor",
+      "price": 7599,
+      "sizes": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "stock": 5,
+      "image": "/shoe4.jpg.png",
+      "description": "High-traction lugged outsole built for rugged terrain and wet trails."
+    }
+  ],
+  "cart": [
+    {
+      "shoeId": "2",
+      "name": "Urban Court Low",
+      "brand": "Adidas",
+      "price": 6499,
+      "image": "/shoe3.jpg.png",
+      "selectedSize": 9,
+      "quantity": 1,
+      "id": "byPJuhq0_EI"
+    },
+    {
+      "shoeId": "3",
+      "name": "Apex Trail Pro",
+      "brand": "Puma",
+      "price": 7599,
+      "image": "/shoe4.jpg.png",
+      "selectedSize": 10,
+      "quantity": 1,
+      "id": "yty8CrZK6V8"
+    }
+  ],
+  "wishlist": [
+    {
+      "shoeId": "1",
+      "name": "Air Pulse Runner",
+      "brand": "Nike",
+      "category": "Running",
+      "price": 8999,
+      "image": "/shoe2.jpg.png",
+      "id": "TlL3pL5Jves"
+    },
+    {
+      "shoeId": "3",
+      "name": "Apex Trail Pro",
+      "brand": "Puma",
+      "category": "Outdoor",
+      "price": 7599,
+      "image": "/shoe4.jpg.png",
+      "id": "owsY88aExMI"
+    }
+  ],
+  "orders": [
+    {
+      "items": [
+        {
+          "shoeId": "2",
+          "name": "Urban Court Low",
+          "brand": "Adidas",
+          "price": 6499,
+          "image": "/shoe3.jpg.png",
+          "selectedSize": 7,
+          "quantity": 1,
+          "id": "t-IPnmdp3yc"
+        }
+      ],
+      "subtotal": 6499,
+      "gst": 1170,
+      "total": 7669,
+      "createdAt": "2026-12-01T10:04:27.197Z",
+      "id": "HdEDyuoA6MQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
