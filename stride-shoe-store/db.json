@@ -14,7 +14,7 @@
         11
       ],
       "stock": 14,
-      "image": "/shoe2.jpg.png",
+      "image": "/shoe2.png",
       "description": "Lightweight breathable mesh running shoe with responsive foam cushioning."
     },
     {
@@ -31,7 +31,7 @@
         10
       ],
       "stock": 7,
-      "image": "/shoe3.jpg.png",
+      "image": "/shoe3.png",
       "description": "Classic low-top leather sneaker engineered for everyday street comfort."
     },
     {
@@ -47,7 +47,7 @@
         11
       ],
       "stock": 5,
-      "image": "/shoe4.jpg.png",
+      "image": "/shoe4.png",
       "description": "High-traction lugged outsole built for rugged terrain and wet trails."
     }
   ],
@@ -57,7 +57,7 @@
       "name": "Urban Court Low",
       "brand": "Adidas",
       "price": 6499,
-      "image": "/shoe3.jpg.png",
+      "image": "/shoe3.png",
       "selectedSize": 9,
       "quantity": 1,
       "id": "byPJuhq0_EI"
@@ -67,10 +67,20 @@
       "name": "Apex Trail Pro",
       "brand": "Puma",
       "price": 7599,
-      "image": "/shoe4.jpg.png",
+      "image": "/shoe4.png",
       "selectedSize": 10,
       "quantity": 1,
       "id": "yty8CrZK6V8"
+    },
+    {
+      "shoeId": "3",
+      "name": "Apex Trail Pro",
+      "brand": "Puma",
+      "price": 7599,
+      "image": "/shoe4.png",
+      "selectedSize": 9,
+      "quantity": 1,
+      "id": "yPJkCOR_kUU"
     }
   ],
   "wishlist": [
@@ -80,7 +90,7 @@
       "brand": "Nike",
       "category": "Running",
       "price": 8999,
-      "image": "/shoe2.jpg.png",
+      "image": "/shoe2.png",
       "id": "TlL3pL5Jves"
     },
     {
@@ -89,7 +99,7 @@
       "brand": "Puma",
       "category": "Outdoor",
       "price": 7599,
-      "image": "/shoe4.jpg.png",
+      "image": "/shoe4.png",
       "id": "owsY88aExMI"
     }
   ],
@@ -101,7 +111,7 @@
           "name": "Urban Court Low",
           "brand": "Adidas",
           "price": 6499,
-          "image": "/shoe3.jpg.png",
+          "image": "/shoe3.png",
           "selectedSize": 7,
           "quantity": 1,
           "id": "t-IPnmdp3yc"

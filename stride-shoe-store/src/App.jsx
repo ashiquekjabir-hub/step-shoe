@@ -12,7 +12,6 @@ function App() {
   const [searchQuery, setSearchQuery] = useState("");
   const [cartCount, setCartCount] = useState(0);
   const [wishlistCount, setWishlistCount] = useState(0);
-  const [showIntro, setShowIntro] = useState(true);
 
   const refreshCounts = async () => {
     const [cartRes, wishRes] = await Promise.all([getCartAPI(), getWishlistAPI()]);
@@ -31,27 +30,6 @@ function App() {
 
   return (
     <BrowserRouter>
-    {showIntro && (
-        <div
-          className="position-fixed top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center align-items-center bg-dark text-white"
-          style={{ zIndex: 2000 }}
-        >
-          <img
-            src="/shoegif,jpg.png.gif"
-            alt="Welcome to Step Standard"
-            className="img-fluid rounded mb-3"
-            style={{ maxWidth: "360px" }}
-          />
-          <h3 className="fw-bold mb-3">Step Standard</h3>
-          <button
-            type="button"
-            onClick={() => setShowIntro(false)}
-            className="btn btn-warning btn-sm fw-semibold"
-          >
-            Enter Store
-          </button>
-        </div>
-      )}
       <Header
         cartCount={cartCount}
         wishlistCount={wishlistCount}

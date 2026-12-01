@@ -88,7 +88,7 @@ function Home({ searchQuery, refreshCounts }) {
       </div>
       <div className="mb-4 text-center">
         <img
-          src="/shoegif,jpg.png.gif"
+          src="/shoegif.png"
           alt="Featured shoe animation"
           className="img-fluid rounded shadow"
           style={{ maxHeight: "240px", objectFit: "cover" }}

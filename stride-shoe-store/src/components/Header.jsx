@@ -8,7 +8,7 @@ function Header({ cartCount, wishlistCount, searchQuery, setSearchQuery }) {
       <div className="container">
         <Link className="navbar-brand fw-bold d-flex align-items-center gap-2" to="/">
           <img
-            src="/shoelog.png.jpg"
+            src="/shoelog.png"
             alt=""
             width="40"
             height="40"
